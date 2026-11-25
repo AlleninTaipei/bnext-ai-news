@@ -1,8 +1,8 @@
 # bnext AI 新聞摘要總覽
 
 > 來源：[數位時代「AI 與大數據」分類頁](https://www.bnext.com.tw/categories/ai)  
-> 整理日期：2026-11-20  
-> 追蹤最新 20 頁、共計 497 篇文章，涵蓋 AI 產品發布、企業應用、產業動態、職場管理等主題。
+> 整理日期：2026-11-25  
+> 追蹤最新 20 頁、共計 501 篇文章，涵蓋 AI 產品發布、企業應用、產業動態、職場管理等主題。
 
 ---
 
@@ -10,10 +10,10 @@
 
 | 項目 | 數量 |
 |------|------|
-| 文章總數 | 497 篇 |
-| 本次新增 | 10 篇 |
+| 文章總數 | 501 篇 |
+| 本次新增 | 4 篇 |
 | 主題分類 | 8 大類 |
-| 更新日期 | 2026-11-20 |
+| 更新日期 | 2026-11-25 |
 
 ---
 
@@ -21,7 +21,16 @@
 
 保留最近 2 次更新新增的文章, 發布時間為抓取當下的相對時間.
 
-### 2026-11-20 本次新增 (10 篇)
+### 2026-11-25 本次新增 (4 篇)
+
+| 標題 | 發布時間 | 分類 | 連結 |
+|------|----------|------|------|
+| AI導入了，效率卻沒提升？專家揭企業落地4大黑洞，為何99%成功率仍不夠？ | 16小時前 | 企業應用案例 / 技術與安全 | [閱讀](https://www.bnext.com.tw/article/93191/enterprise-ai-agent-four-operational-black-holes) |
+| 超級AI即將到來！Meta首席AI長汪滔示警：未來一年是關鍵，人類不能把社會交給AI | 23小時前 | 產業動態與市場 / 技術與安全 | [閱讀](https://www.bnext.com.tw/article/93182/meta-alexandr-wang-superintelligence-arriving) |
+| Claude非營利優惠每人月付8美元起！台灣哪些組織能申請？資格、流程一次看 | 1天前 | 產品發布與更新 / 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93168/claude-nonprofit-discount-eligibility-application) |
+| 黎曼猜想是什麼？Anthropic數學家靠Claude破解167年懸案，為何學界不盡然買單？ | 1天前 | 技術與安全 | [閱讀](https://www.bnext.com.tw/article/93162/anthropic-claude-riemann-hypothesis-proof) |
+
+### 2026-11-20 前次新增 (10 篇)
 
 | 標題 | 發布時間 | 分類 | 連結 |
 |------|----------|------|------|
@@ -36,33 +45,12 @@
 | 你只用到Claude的一成功力？17個進階技巧，記憶、Projects、提示詞設定一次學 | 2天前 | 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93067/claude-17-advanced-tips-memory-projects-prompts) |
 | 蘋果智慧眼鏡鎖定2027亮相！主打Siri語音操控第三方App，動口就能叫車、點咖啡 | 4天前 | 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93073/apple-smart-glasses-siri-third-party-apps) |
 
-### 2026-11-16 前次新增 (17 篇)
-
-| 標題 | 發布時間 | 分類 | 連結 |
-|------|----------|------|------|
-| 用Claude一次整理出國行程！免費版製作旅遊網站，航班、地圖、記帳全都有 | 9分前 | 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93065/claude-travel-itinerary-website-tutorial) |
-| Google發表Gemini 4 Hydrogen！智慧指數小勝Argon，速度比3.8 Flash快2.5倍 | 2天前 | 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93061/gemini-4-hydrogen-launch) |
-| 奧特曼與三星閉門會面內幕！示警AI算力需求恐「重複計算」，親揭OpenAI賺錢術 | 2天前 | 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93054/sam-altman-samsung-ai-compute-demand-openai) |
-| 用AI幫市民找姻緣！東京都廳怎麼推AI？台北選戰可借鏡的首都經驗 | 2天前 | 政策與法規 / 企業應用案例 | [閱讀](https://www.bnext.com.tw/article/93050/tokyo-government-ai-matchmaking-taipei-election) |
-| 黃仁勳離開輝達後，晶片可以繼續賣，但誰能看見下一個AI浪潮？ | 3天前 | 產業動態與市場 / 職場與管理 | [閱讀](https://www.bnext.com.tw/article/93044/nvidia-jensen-huang-step-down-successor-challenge) |
-| 黃仁勳辭去輝達CEO！結束33年掌舵生涯，財務長暫代執行長、董事會啟動接班 | 3天前 | 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93043/jensen-huang-resigns-nvidia-ceo-colette-kress-interim) |
-| 輸出Token免費！Google推出決策模型Gemini Decision 1，不逐字生成直接替選項打分 | 3天前 | 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93032/google-gemini-decision-1-decisions-api) |
-| 黃仁勳再爆婚外情！《紐時》揭對象是輝達直屬高管，3月曾被拍下親密互動 | 3天前 | 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93025/jensen-huang-affair-nvidia-executive-kimberly-powell) |
-| 黃仁勳認婚外情後首度現身輝達總部！開會先向員工道歉，內部氣氛曝光 | 4天前 | 產業動態與市場 / 職場與管理 | [閱讀](https://www.bnext.com.tw/article/93024/jensen-huang-nvidia-headquarters-apology-affair) |
-| 職場出現「AI保母」！上班族每週花6.4小時照顧AI，為何愈用愈累？ | 4天前 | 職場與管理 | [閱讀](https://www.bnext.com.tw/article/93023/botsitting-ai-babysitting-workers-6-hours) |
-| IPO前夕發表AI辦公套件！Anthropic推出Claude Sheets，正面挑戰微軟與Google | 4天前 | 產品發布與更新 / 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93022/anthropic-claude-sheets-office-tools-ipo) |
-| Anthropic啟動IPO路演！估值衝上1.4兆美元、股票代號「ANT」，台積電等7巨頭私募力挺 | 4天前 | 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93013/anthropic-ipo-roadshow-price-range-ant) |
-| Anthropic發表Claude 5.2雙模型！第三方評測登頂、API降價兩成，模型怎麼設定才划算？ | 5天前 | 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93003/claude-fable-mythos-5-2-release) |
-| Claude 新增「個人理財」功能！串接銀行與信用卡帳戶，一鍵分析支出、揪出重複扣款 | 5天前 | 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93001/claude-personal-finance-plaid-beta) |
-| 觀點｜Q3財報兩樣情！英特爾與AMD的勝負差距，藏在「代理式 AI」戰略裡 | 5天前 | 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/92998/intel-amd-q3-2026-earnings-contrast) |
-| Anthropic執行長被問倒了？印度投資人揭隱憂：AI愈強，合作夥伴愈難生存 | 6天前 | 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/92968/ai-wealth-inequality-compute-economy) |
-| 不滿蘋果AI進度落後！CEO特納斯密會軟體主管施壓，要Siri加速「Agent化」 | 6天前 | 產業動態與市場 / 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/92975/apple-ternus-siri-ai-agent) |
-
 ---
 
 ## 主題分類
 
 ### 產品發布與更新
+- [Claude非營利優惠每人月付8美元起！台灣哪些組織能申請？資格、流程一次看](https://www.bnext.com.tw/article/93168/claude-nonprofit-discount-eligibility-application)
 - [Google AI變聰明了！Gemini 4 Neon緊追GPT-6.2與Claude Fable 5.2，寫程式奪第一](https://www.bnext.com.tw/article/93119/google-gemini-4-neon-launch-pricing)
 - [效能逼近Claude價格只要5%！微軟Ignite連發7款MAI模型搶市，主打「便宜又夠用」](https://www.bnext.com.tw/article/93105/microsoft-mai-seven-models-ignite-2026)
 - [GPT-6.2 Astra與Sol登場！OpenAI旗艦模型降價2成、3D評測奪冠，寫程式代理卻遭疑原地踏步](https://www.bnext.com.tw/article/93103/openai-gpt-6-2-astra-sol-launch)
@@ -204,6 +192,7 @@
 - [Claude Opus 4.7提示詞攻略!Anthropic官方曝5大調整,如何讓舊prompt一次升級?](https://www.bnext.com.tw/article/91048/claude-opus-4-7-prompting-guide-for-better-responses)
 
 ### 企業應用案例
+- [AI導入了，效率卻沒提升？專家揭企業落地4大黑洞，為何99%成功率仍不夠？](https://www.bnext.com.tw/article/93191/enterprise-ai-agent-four-operational-black-holes)
 - [用AI幫市民找姻緣！東京都廳怎麼推AI？台北選戰可借鏡的首都經驗](https://www.bnext.com.tw/article/93050/tokyo-government-ai-matchmaking-taipei-election)
 - [AI轉型不只導入工具，更要培養人才！從組織升級到製造現場，打造產業AI即戰力](https://www.bnext.com.tw/article/92957/2026aitalentforum)
 - [聚焦中小企業AI應用！臺英中小企業AI論壇從數位韌性、節能減碳到女性領導力，分享轉型實務](https://www.bnext.com.tw/article/92863/UK%E2%80%93TaiwanSMEAIForum)
@@ -271,6 +260,7 @@
 - [幫富士康、永豐餘做虛擬分身!他導入AI把20人團隊精簡到4人、產能反拉5倍](https://www.bnext.com.tw/article/91049/ai-professionals-rubens)
 
 ### 產業動態與市場
+- [超級AI即將到來！Meta首席AI長汪滔示警：未來一年是關鍵，人類不能把社會交給AI](https://www.bnext.com.tw/article/93182/meta-alexandr-wang-superintelligence-arriving)
 - [Google AI變聰明了！Gemini 4 Neon緊追GPT-6.2與Claude Fable 5.2，寫程式奪第一](https://www.bnext.com.tw/article/93119/google-gemini-4-neon-launch-pricing)
 - [AI泡沫疑慮升溫！輝達為何不怕？除了賣GPU，還想靠這門生意年年賺](https://www.bnext.com.tw/article/92683/nvidia-revenue-structure-software-licensing)
 - [效能逼近Claude價格只要5%！微軟Ignite連發7款MAI模型搶市，主打「便宜又夠用」](https://www.bnext.com.tw/article/93105/microsoft-mai-seven-models-ignite-2026)
@@ -399,6 +389,9 @@
 - [行銷人AI實戰指南!「Gemini+NotebookLM」工作流,把10小時市場研究壓縮成20分鐘](https://www.bnext.com.tw/article/91075/gemini-notebooklm-8-step-market-research-workflow)
 
 ### 技術與安全
+- [AI導入了，效率卻沒提升？專家揭企業落地4大黑洞，為何99%成功率仍不夠？](https://www.bnext.com.tw/article/93191/enterprise-ai-agent-four-operational-black-holes)
+- [超級AI即將到來！Meta首席AI長汪滔示警：未來一年是關鍵，人類不能把社會交給AI](https://www.bnext.com.tw/article/93182/meta-alexandr-wang-superintelligence-arriving)
+- [黎曼猜想是什麼？Anthropic數學家靠Claude破解167年懸案，為何學界不盡然買單？](https://www.bnext.com.tw/article/93162/anthropic-claude-riemann-hypothesis-proof)
 - [AI界重大突破！MIT研究新發現：AI能直接修改另一個AI，不用重新訓練就能變強](https://www.bnext.com.tw/article/93114/mit-llm-weight-space-programming)
 - [幣安史上最大劫案！FBI控北韓駭客盜走60億美元，活動代號「TraderTraitor」有何來頭？](https://www.bnext.com.tw/article/92875/fbi-north-korea-binance-6-billion-crypto-hack)
 - [OpenAI宣稱推翻「指數時間假設」，震撼電腦科學界！ETH是什麼，為何牽動數百篇研究？](https://www.bnext.com.tw/article/92849/openai-exponential-time-hypothesis-eth)
@@ -559,6 +552,7 @@
 - [無痛跳槽新AI工具!他教一招省力心法+提示詞,不必啃教學影片](https://www.bnext.com.tw/article/91043/how-to-adopt-ai-tools)
 
 ### 教學與工具應用
+- [Claude非營利優惠每人月付8美元起！台灣哪些組織能申請？資格、流程一次看](https://www.bnext.com.tw/article/93168/claude-nonprofit-discount-eligibility-application)
 - [Claude又跳「已達使用上限」？5招讓額度更耐用，工作別做到一半卡住](https://www.bnext.com.tw/article/93115/claude-usage-limit-saving-tips)
 - [買了Google AI Pro只會用Gemini聊天？這8種隱藏AI工具，幫你把訂閱費用好用滿](https://www.bnext.com.tw/article/93098/google-ai-pro-8-tools-features-tutorial)
 - [你只用到Claude的一成功力？17個進階技巧，記憶、Projects、提示詞設定一次學](https://www.bnext.com.tw/article/93067/claude-17-advanced-tips-memory-projects-prompts)
