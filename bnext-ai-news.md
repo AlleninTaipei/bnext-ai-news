@@ -1,8 +1,8 @@
 # bnext AI 新聞摘要總覽
 
 > 來源：[數位時代「AI 與大數據」分類頁](https://www.bnext.com.tw/categories/ai)  
-> 整理日期：2026-11-25  
-> 追蹤最新 20 頁、共計 501 篇文章，涵蓋 AI 產品發布、企業應用、產業動態、職場管理等主題。
+> 整理日期：2026-11-27  
+> 追蹤最新 20 頁、共計 505 篇文章，涵蓋 AI 產品發布、企業應用、產業動態、職場管理等主題。
 
 ---
 
@@ -10,10 +10,10 @@
 
 | 項目 | 數量 |
 |------|------|
-| 文章總數 | 501 篇 |
+| 文章總數 | 505 篇 |
 | 本次新增 | 4 篇 |
 | 主題分類 | 8 大類 |
-| 更新日期 | 2026-11-25 |
+| 更新日期 | 2026-11-27 |
 
 ---
 
@@ -21,7 +21,16 @@
 
 保留最近 2 次更新新增的文章, 發布時間為抓取當下的相對時間.
 
-### 2026-11-25 本次新增 (4 篇)
+### 2026-11-27 本次新增 (4 篇)
+
+| 標題 | 發布時間 | 分類 | 連結 |
+|------|----------|------|------|
+| Google打響AI價格戰！Gemini 4 Neon便宜25%、效能直逼頂尖模型，市場競爭再升溫 | 16小時前 | 產品發布與更新 / 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93227/gemini-4-neon-claude-opus-price-war) |
+| 黃仁勳下一步要賺什麼錢？輝達瞄準兆美元AI工廠市場，關鍵布局早在2020年 | 19小時前 | 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93216/nvidia-jensen-huang-ai-factory-trillion-dollar-market) |
+| Claude又解鎖新功能！AI工具秒變桌面App、免費版也能用，實作教學與提示詞一次看 | 1天前 | 產品發布與更新 / 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93214/claude-install-as-app-tutorial) |
+| 問世28年，Google搜尋迎來AI大改版！經典搜尋按鈕退場，Gemini進駐首頁 | 1天前 | 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93204/google-search-homepage-redesign-ai-shortcuts) |
+
+### 2026-11-25 前次新增 (4 篇)
 
 | 標題 | 發布時間 | 分類 | 連結 |
 |------|----------|------|------|
@@ -30,26 +39,14 @@
 | Claude非營利優惠每人月付8美元起！台灣哪些組織能申請？資格、流程一次看 | 1天前 | 產品發布與更新 / 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93168/claude-nonprofit-discount-eligibility-application) |
 | 黎曼猜想是什麼？Anthropic數學家靠Claude破解167年懸案，為何學界不盡然買單？ | 1天前 | 技術與安全 | [閱讀](https://www.bnext.com.tw/article/93162/anthropic-claude-riemann-hypothesis-proof) |
 
-### 2026-11-20 前次新增 (10 篇)
-
-| 標題 | 發布時間 | 分類 | 連結 |
-|------|----------|------|------|
-| Google AI變聰明了！Gemini 4 Neon緊追GPT-6.2與Claude Fable 5.2，寫程式奪第一 | 1天前 | 產品發布與更新 / 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93119/google-gemini-4-neon-launch-pricing) |
-| Claude又跳「已達使用上限」？5招讓額度更耐用，工作別做到一半卡住 | 1天前 | 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93115/claude-usage-limit-saving-tips) |
-| AI界重大突破！MIT研究新發現：AI能直接修改另一個AI，不用重新訓練就能變強 | 1天前 | 技術與安全 | [閱讀](https://www.bnext.com.tw/article/93114/mit-llm-weight-space-programming) |
-| AI泡沫疑慮升溫！輝達為何不怕？除了賣GPU，還想靠這門生意年年賺 | 1天前 | 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/92683/nvidia-revenue-structure-software-licensing) |
-| 買了Google AI Pro只會用Gemini聊天？這8種隱藏AI工具，幫你把訂閱費用好用滿 | 1天前 | 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93098/google-ai-pro-8-tools-features-tutorial) |
-| 效能逼近Claude價格只要5%！微軟Ignite連發7款MAI模型搶市，主打「便宜又夠用」 | 2天前 | 產品發布與更新 / 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93105/microsoft-mai-seven-models-ignite-2026) |
-| GPT-6.2 Astra與Sol登場！OpenAI旗艦模型降價2成、3D評測奪冠，寫程式代理卻遭疑原地踏步 | 2天前 | 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93103/openai-gpt-6-2-astra-sol-launch) |
-| Claude母公司上市掀搶購潮！Anthropic認購需求近7倍，台灣人怎麼買？ | 2天前 | 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93102/anthropic-ipo-ant-nasdaq-taiwan-how-to-buy) |
-| 你只用到Claude的一成功力？17個進階技巧，記憶、Projects、提示詞設定一次學 | 2天前 | 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93067/claude-17-advanced-tips-memory-projects-prompts) |
-| 蘋果智慧眼鏡鎖定2027亮相！主打Siri語音操控第三方App，動口就能叫車、點咖啡 | 4天前 | 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93073/apple-smart-glasses-siri-third-party-apps) |
-
 ---
 
 ## 主題分類
 
 ### 產品發布與更新
+- [Google打響AI價格戰！Gemini 4 Neon便宜25%、效能直逼頂尖模型，市場競爭再升溫](https://www.bnext.com.tw/article/93227/gemini-4-neon-claude-opus-price-war)
+- [Claude又解鎖新功能！AI工具秒變桌面App、免費版也能用，實作教學與提示詞一次看](https://www.bnext.com.tw/article/93214/claude-install-as-app-tutorial)
+- [問世28年，Google搜尋迎來AI大改版！經典搜尋按鈕退場，Gemini進駐首頁](https://www.bnext.com.tw/article/93204/google-search-homepage-redesign-ai-shortcuts)
 - [Claude非營利優惠每人月付8美元起！台灣哪些組織能申請？資格、流程一次看](https://www.bnext.com.tw/article/93168/claude-nonprofit-discount-eligibility-application)
 - [Google AI變聰明了！Gemini 4 Neon緊追GPT-6.2與Claude Fable 5.2，寫程式奪第一](https://www.bnext.com.tw/article/93119/google-gemini-4-neon-launch-pricing)
 - [效能逼近Claude價格只要5%！微軟Ignite連發7款MAI模型搶市，主打「便宜又夠用」](https://www.bnext.com.tw/article/93105/microsoft-mai-seven-models-ignite-2026)
@@ -260,6 +257,8 @@
 - [幫富士康、永豐餘做虛擬分身!他導入AI把20人團隊精簡到4人、產能反拉5倍](https://www.bnext.com.tw/article/91049/ai-professionals-rubens)
 
 ### 產業動態與市場
+- [Google打響AI價格戰！Gemini 4 Neon便宜25%、效能直逼頂尖模型，市場競爭再升溫](https://www.bnext.com.tw/article/93227/gemini-4-neon-claude-opus-price-war)
+- [黃仁勳下一步要賺什麼錢？輝達瞄準兆美元AI工廠市場，關鍵布局早在2020年](https://www.bnext.com.tw/article/93216/nvidia-jensen-huang-ai-factory-trillion-dollar-market)
 - [超級AI即將到來！Meta首席AI長汪滔示警：未來一年是關鍵，人類不能把社會交給AI](https://www.bnext.com.tw/article/93182/meta-alexandr-wang-superintelligence-arriving)
 - [Google AI變聰明了！Gemini 4 Neon緊追GPT-6.2與Claude Fable 5.2，寫程式奪第一](https://www.bnext.com.tw/article/93119/google-gemini-4-neon-launch-pricing)
 - [AI泡沫疑慮升溫！輝達為何不怕？除了賣GPU，還想靠這門生意年年賺](https://www.bnext.com.tw/article/92683/nvidia-revenue-structure-software-licensing)
@@ -552,6 +551,7 @@
 - [無痛跳槽新AI工具!他教一招省力心法+提示詞,不必啃教學影片](https://www.bnext.com.tw/article/91043/how-to-adopt-ai-tools)
 
 ### 教學與工具應用
+- [Claude又解鎖新功能！AI工具秒變桌面App、免費版也能用，實作教學與提示詞一次看](https://www.bnext.com.tw/article/93214/claude-install-as-app-tutorial)
 - [Claude非營利優惠每人月付8美元起！台灣哪些組織能申請？資格、流程一次看](https://www.bnext.com.tw/article/93168/claude-nonprofit-discount-eligibility-application)
 - [Claude又跳「已達使用上限」？5招讓額度更耐用，工作別做到一半卡住](https://www.bnext.com.tw/article/93115/claude-usage-limit-saving-tips)
 - [買了Google AI Pro只會用Gemini聊天？這8種隱藏AI工具，幫你把訂閱費用好用滿](https://www.bnext.com.tw/article/93098/google-ai-pro-8-tools-features-tutorial)
