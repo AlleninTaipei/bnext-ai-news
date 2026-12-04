@@ -1,8 +1,8 @@
 # bnext AI 新聞摘要總覽
 
 > 來源：[數位時代「AI 與大數據」分類頁](https://www.bnext.com.tw/categories/ai)  
-> 整理日期：2026-12-02  
-> 追蹤最新 20 頁、共計 512 篇文章，涵蓋 AI 產品發布、企業應用、產業動態、職場管理等主題。
+> 整理日期：2026-12-04  
+> 追蹤最新 20 頁、共計 513 篇文章，涵蓋 AI 產品發布、企業應用、產業動態、職場管理等主題。
 
 ---
 
@@ -10,10 +10,10 @@
 
 | 項目 | 數量 |
 |------|------|
-| 文章總數 | 512 篇 |
-| 本次新增 | 7 篇 |
+| 文章總數 | 513 篇 |
+| 本次新增 | 1 篇 |
 | 主題分類 | 8 大類 |
-| 更新日期 | 2026-12-02 |
+| 更新日期 | 2026-12-04 |
 
 ---
 
@@ -21,7 +21,13 @@
 
 保留最近 2 次更新新增的文章, 發布時間為抓取當下的相對時間.
 
-### 2026-12-02 本次新增 (7 篇)
+### 2026-12-04 本次新增 (1 篇)
+
+| 標題 | 發布時間 | 分類 | 連結 |
+|------|----------|------|------|
+| AI語音不再慢半拍！Google發表Gemini 4 Live，看畫面會主動提醒、口譯起步縮到2秒內 | 1天前 | 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93326/google-gemini-4-live-translate-pricing) |
+
+### 2026-12-02 前次新增 (7 篇)
 
 | 標題 | 發布時間 | 分類 | 連結 |
 |------|----------|------|------|
@@ -33,20 +39,12 @@
 | 一封外流信震撼矽谷！前OpenAI研究員預言「輝達技術將過時」，Anthropic有望成全球最賺錢公司 | 2天前 | 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93264/leopold-aschenbrenner-investor-letter-ai-predictions) |
 | AI告訴我哪一步勝率最高，我反而更害怕犯錯！職業棋士黑嘉嘉如何走出「最佳解」陷阱？ | 5天前 | 職場與管理 / 其他 | [閱讀](https://www.bnext.com.tw/article/93247/hei-jiajia-ai-go-human-judgment) |
 
-### 2026-11-27 前次新增 (4 篇)
-
-| 標題 | 發布時間 | 分類 | 連結 |
-|------|----------|------|------|
-| Google打響AI價格戰！Gemini 4 Neon便宜25%、效能直逼頂尖模型，市場競爭再升溫 | 16小時前 | 產品發布與更新 / 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93227/gemini-4-neon-claude-opus-price-war) |
-| 黃仁勳下一步要賺什麼錢？輝達瞄準兆美元AI工廠市場，關鍵布局早在2020年 | 19小時前 | 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93216/nvidia-jensen-huang-ai-factory-trillion-dollar-market) |
-| Claude又解鎖新功能！AI工具秒變桌面App、免費版也能用，實作教學與提示詞一次看 | 1天前 | 產品發布與更新 / 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93214/claude-install-as-app-tutorial) |
-| 問世28年，Google搜尋迎來AI大改版！經典搜尋按鈕退場，Gemini進駐首頁 | 1天前 | 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93204/google-search-homepage-redesign-ai-shortcuts) |
-
 ---
 
 ## 主題分類
 
 ### 產品發布與更新
+- [AI語音不再慢半拍！Google發表Gemini 4 Live，看畫面會主動提醒、口譯起步縮到2秒內](https://www.bnext.com.tw/article/93326/google-gemini-4-live-translate-pricing)
 - [亞馬遜發表1.1兆參數開源模型Ergo！攜自研晶片Trainium3SR，寫程式效能稱霸美系開源](https://www.bnext.com.tw/article/93304/amazon-ergo-open-weight-model-trainium3sr)
 - [Google內部文件揭發展藍圖！2027年起，搜尋不只找答案，還要「替你做事」](https://www.bnext.com.tw/article/93293/google-search-personal-knowledge-agent-roadmap)
 - [Google打響AI價格戰！Gemini 4 Neon便宜25%、效能直逼頂尖模型，市場競爭再升溫](https://www.bnext.com.tw/article/93227/gemini-4-neon-claude-opus-price-war)
