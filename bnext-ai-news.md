@@ -1,8 +1,8 @@
 # bnext AI 新聞摘要總覽
 
 > 來源：[數位時代「AI 與大數據」分類頁](https://www.bnext.com.tw/categories/ai)  
-> 整理日期：2026-12-04  
-> 追蹤最新 20 頁、共計 513 篇文章，涵蓋 AI 產品發布、企業應用、產業動態、職場管理等主題。
+> 整理日期：2026-12-11  
+> 追蹤最新 20 頁、共計 529 篇文章，涵蓋 AI 產品發布、企業應用、產業動態、職場管理等主題。
 
 ---
 
@@ -10,10 +10,10 @@
 
 | 項目 | 數量 |
 |------|------|
-| 文章總數 | 513 篇 |
-| 本次新增 | 1 篇 |
+| 文章總數 | 529 篇 |
+| 本次新增 | 16 篇 |
 | 主題分類 | 8 大類 |
-| 更新日期 | 2026-12-04 |
+| 更新日期 | 2026-12-11 |
 
 ---
 
@@ -21,29 +21,42 @@
 
 保留最近 2 次更新新增的文章, 發布時間為抓取當下的相對時間.
 
-### 2026-12-04 本次新增 (1 篇)
+### 2026-12-11 本次新增 (16 篇)
+
+| 標題 | 發布時間 | 分類 | 連結 |
+|------|----------|------|------|
+| DeepSeek傳衝刺上海科創板IPO！估值喊上2,500億美元，較10月翻近3倍 | 31分前 | 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93464/deepseek-shanghai-ipo-250-billion-valuation) |
+| Muse、Claude Duet⋯AI助理愈來愈多，為何我反而更忙了？ | 1小時前 | 職場與管理 / 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93461/personal-ai-assistants-span) |
+| 網路變更如何從半夜移到白天？遠傳井琪拆解「零錯誤」加AI的做法，看懂人力、電力精準取用邏輯 | 2小時前 | 企業應用案例 | [閱讀](https://www.bnext.com.tw/article/93427/far-eastone-ai-network-change-base-station-energy-saving) |
+| Muse同名App不只一款！3個辨識技巧找對官方版本，邀請碼兌換再領10億Token | 18小時前 | 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93457/muse-download-official-app) |
+| Muse台灣版怎麼用？從momo、蝦皮比價到日本訂票，6組提示詞教你輕鬆上手 | 19小時前 | 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93453/meta-muse-taiwan-prompt-guide) |
+| Nano Banana 3來了！AI生圖進入「圖層編輯」時代，去背、改字、換色不用重生整張圖 | 19小時前 | 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93410/google-nano-banana-3-ai-image-layer-editing) |
+| Muse新手必看！如何讓AI助理更好用？15個實用Skill推薦與安裝教學 | 19小時前 | 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93450/meta-muse-taiwan-beginner-guide-15-skills) |
+| Gemini Notebook筆記能變漫畫了！搭載Nano Banana 3，可自選畫風、語言與篇幅 | 1天前 | 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93422/gemini-notebook-comics-nano-banana-3) |
+| 圖解｜麥肯錫14項技術趨勢：從機器人、半導體到電力，企業導入實體AI前要先評估什麼？ | 2天前 | 產業動態與市場 / 企業應用案例 | [閱讀](https://www.bnext.com.tw/article/93402/mckinsey-technology-trends-outlook-2026-physical-ai) |
+| AI進展像提早了20年！簡立峰：組織得從棒球隊變籃球隊，只懂單一環節的人用不好AI | 2天前 | 職場與管理 | [閱讀](https://www.bnext.com.tw/article/93401/ai-pi-shaped-talent) |
+| 全員就業卻淪永久底層？DeepMind揭AI時代「管家經濟」陷阱，人類還剩什麼值錢？ | 2天前 | 職場與管理 / 其他 | [閱讀](https://www.bnext.com.tw/article/93406/deepmind-butler-economy-human-premium) |
+| 想學AI別急著花錢！政府幫上班族出8成學費，近萬元課程自付不到2千元 | 2天前 | 政策與法規 / 職場與管理 | [閱讀](https://www.bnext.com.tw/article/93404/ojt-training-subsidy-100k-ai-courses-2027) |
+| 換AI工具不必從頭教起！輝達、OpenAI、微軟與Notion聯手推「可互通情境」標準 | 2天前 | 產業動態與市場 / 技術與安全 | [閱讀](https://www.bnext.com.tw/article/93400/nvidia-openai-microsoft-notion-interoperable-context) |
+| Gemini 4 Live Translate上線！Google翻譯搭配任何耳機，就能聽懂70多種語言：教學一次看 | 2天前 | 產品發布與更新 / 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93396/gemini-4-live-translate-google-translate-headphones) |
+| 98%的程式碼都交給AI，為何工作反而更累？27年資深工程師揭「深藍焦慮」 | 3天前 | 職場與管理 | [閱讀](https://www.bnext.com.tw/article/93385/simon-willison-ai-agents-engineer-burnout) |
+| 看到厲害的AI作品，卻不知道怎麼做？一組「逆向提示詞」拆解製作流程，讓你也能學會 | 4天前 | 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93358/ai-reverse-prompting-tutorial) |
+
+### 2026-12-04 前次新增 (1 篇)
 
 | 標題 | 發布時間 | 分類 | 連結 |
 |------|----------|------|------|
 | AI語音不再慢半拍！Google發表Gemini 4 Live，看畫面會主動提醒、口譯起步縮到2秒內 | 1天前 | 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93326/google-gemini-4-live-translate-pricing) |
-
-### 2026-12-02 前次新增 (7 篇)
-
-| 標題 | 發布時間 | 分類 | 連結 |
-|------|----------|------|------|
-| 每天滑Threads都在看？牛津2026年度字「Slopaganda」暴增1300%，AI劣質政宣為何更洗腦 | 51分前 | 技術與安全 / 其他 | [閱讀](https://www.bnext.com.tw/article/93315/oxford-word-of-the-year-2026-slopaganda) |
-| 亞馬遜發表1.1兆參數開源模型Ergo！攜自研晶片Trainium3SR，寫程式效能稱霸美系開源 | 4小時前 | 產品發布與更新 / 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93304/amazon-ergo-open-weight-model-trainium3sr) |
-| Google內部文件揭發展藍圖！2027年起，搜尋不只找答案，還要「替你做事」 | 23小時前 | 產品發布與更新 / 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93293/google-search-personal-knowledge-agent-roadmap) |
-| 7大科技展會一次看！2026年12月到1月AWS、CES到達佛斯大會，時間、亮點總整理 | 1天前 | 產業動態與市場 / 其他 | [閱讀](https://www.bnext.com.tw/article/93283/2026-dec-2027-jan-tech-events-calendar-aws-ces-wef) |
-| 封鎖AI爬蟲，搜尋流量大減8成！數據巨頭Statista為何反而讓AI公司主動找上門？ | 2天前 | 企業應用案例 / 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93265/statista-ai-crawlers-registration-wall-data-licensing) |
-| 一封外流信震撼矽谷！前OpenAI研究員預言「輝達技術將過時」，Anthropic有望成全球最賺錢公司 | 2天前 | 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93264/leopold-aschenbrenner-investor-letter-ai-predictions) |
-| AI告訴我哪一步勝率最高，我反而更害怕犯錯！職業棋士黑嘉嘉如何走出「最佳解」陷阱？ | 5天前 | 職場與管理 / 其他 | [閱讀](https://www.bnext.com.tw/article/93247/hei-jiajia-ai-go-human-judgment) |
 
 ---
 
 ## 主題分類
 
 ### 產品發布與更新
+- [Muse、Claude Duet⋯AI助理愈來愈多，為何我反而更忙了？](https://www.bnext.com.tw/article/93461/personal-ai-assistants-span)
+- [Nano Banana 3來了！AI生圖進入「圖層編輯」時代，去背、改字、換色不用重生整張圖](https://www.bnext.com.tw/article/93410/google-nano-banana-3-ai-image-layer-editing)
+- [Gemini Notebook筆記能變漫畫了！搭載Nano Banana 3，可自選畫風、語言與篇幅](https://www.bnext.com.tw/article/93422/gemini-notebook-comics-nano-banana-3)
+- [Gemini 4 Live Translate上線！Google翻譯搭配任何耳機，就能聽懂70多種語言：教學一次看](https://www.bnext.com.tw/article/93396/gemini-4-live-translate-google-translate-headphones)
 - [AI語音不再慢半拍！Google發表Gemini 4 Live，看畫面會主動提醒、口譯起步縮到2秒內](https://www.bnext.com.tw/article/93326/google-gemini-4-live-translate-pricing)
 - [亞馬遜發表1.1兆參數開源模型Ergo！攜自研晶片Trainium3SR，寫程式效能稱霸美系開源](https://www.bnext.com.tw/article/93304/amazon-ergo-open-weight-model-trainium3sr)
 - [Google內部文件揭發展藍圖！2027年起，搜尋不只找答案，還要「替你做事」](https://www.bnext.com.tw/article/93293/google-search-personal-knowledge-agent-roadmap)
@@ -192,6 +205,8 @@
 - [Claude Opus 4.7提示詞攻略!Anthropic官方曝5大調整,如何讓舊prompt一次升級?](https://www.bnext.com.tw/article/91048/claude-opus-4-7-prompting-guide-for-better-responses)
 
 ### 企業應用案例
+- [網路變更如何從半夜移到白天？遠傳井琪拆解「零錯誤」加AI的做法，看懂人力、電力精準取用邏輯](https://www.bnext.com.tw/article/93427/far-eastone-ai-network-change-base-station-energy-saving)
+- [圖解｜麥肯錫14項技術趨勢：從機器人、半導體到電力，企業導入實體AI前要先評估什麼？](https://www.bnext.com.tw/article/93402/mckinsey-technology-trends-outlook-2026-physical-ai)
 - [封鎖AI爬蟲，搜尋流量大減8成！數據巨頭Statista為何反而讓AI公司主動找上門？](https://www.bnext.com.tw/article/93265/statista-ai-crawlers-registration-wall-data-licensing)
 - [AI導入了，效率卻沒提升？專家揭企業落地4大黑洞，為何99%成功率仍不夠？](https://www.bnext.com.tw/article/93191/enterprise-ai-agent-four-operational-black-holes)
 - [用AI幫市民找姻緣！東京都廳怎麼推AI？台北選戰可借鏡的首都經驗](https://www.bnext.com.tw/article/93050/tokyo-government-ai-matchmaking-taipei-election)
@@ -261,6 +276,9 @@
 - [幫富士康、永豐餘做虛擬分身!他導入AI把20人團隊精簡到4人、產能反拉5倍](https://www.bnext.com.tw/article/91049/ai-professionals-rubens)
 
 ### 產業動態與市場
+- [DeepSeek傳衝刺上海科創板IPO！估值喊上2,500億美元，較10月翻近3倍](https://www.bnext.com.tw/article/93464/deepseek-shanghai-ipo-250-billion-valuation)
+- [圖解｜麥肯錫14項技術趨勢：從機器人、半導體到電力，企業導入實體AI前要先評估什麼？](https://www.bnext.com.tw/article/93402/mckinsey-technology-trends-outlook-2026-physical-ai)
+- [換AI工具不必從頭教起！輝達、OpenAI、微軟與Notion聯手推「可互通情境」標準](https://www.bnext.com.tw/article/93400/nvidia-openai-microsoft-notion-interoperable-context)
 - [亞馬遜發表1.1兆參數開源模型Ergo！攜自研晶片Trainium3SR，寫程式效能稱霸美系開源](https://www.bnext.com.tw/article/93304/amazon-ergo-open-weight-model-trainium3sr)
 - [Google內部文件揭發展藍圖！2027年起，搜尋不只找答案，還要「替你做事」](https://www.bnext.com.tw/article/93293/google-search-personal-knowledge-agent-roadmap)
 - [7大科技展會一次看！2026年12月到1月AWS、CES到達佛斯大會，時間、亮點總整理](https://www.bnext.com.tw/article/93283/2026-dec-2027-jan-tech-events-calendar-aws-ces-wef)
@@ -397,6 +415,7 @@
 - [行銷人AI實戰指南!「Gemini+NotebookLM」工作流,把10小時市場研究壓縮成20分鐘](https://www.bnext.com.tw/article/91075/gemini-notebooklm-8-step-market-research-workflow)
 
 ### 技術與安全
+- [換AI工具不必從頭教起！輝達、OpenAI、微軟與Notion聯手推「可互通情境」標準](https://www.bnext.com.tw/article/93400/nvidia-openai-microsoft-notion-interoperable-context)
 - [每天滑Threads都在看？牛津2026年度字「Slopaganda」暴增1300%，AI劣質政宣為何更洗腦](https://www.bnext.com.tw/article/93315/oxford-word-of-the-year-2026-slopaganda)
 - [AI導入了，效率卻沒提升？專家揭企業落地4大黑洞，為何99%成功率仍不夠？](https://www.bnext.com.tw/article/93191/enterprise-ai-agent-four-operational-black-holes)
 - [超級AI即將到來！Meta首席AI長汪滔示警：未來一年是關鍵，人類不能把社會交給AI](https://www.bnext.com.tw/article/93182/meta-alexandr-wang-superintelligence-arriving)
@@ -484,6 +503,11 @@
 - [從模型競爭走向算力經濟,INFINITIX 助客戶打造軟體定義 AI 基礎建設](https://www.bnext.com.tw/article/91042/infinitix_ai_2026_05)
 
 ### 職場與管理
+- [Muse、Claude Duet⋯AI助理愈來愈多，為何我反而更忙了？](https://www.bnext.com.tw/article/93461/personal-ai-assistants-span)
+- [AI進展像提早了20年！簡立峰：組織得從棒球隊變籃球隊，只懂單一環節的人用不好AI](https://www.bnext.com.tw/article/93401/ai-pi-shaped-talent)
+- [全員就業卻淪永久底層？DeepMind揭AI時代「管家經濟」陷阱，人類還剩什麼值錢？](https://www.bnext.com.tw/article/93406/deepmind-butler-economy-human-premium)
+- [想學AI別急著花錢！政府幫上班族出8成學費，近萬元課程自付不到2千元](https://www.bnext.com.tw/article/93404/ojt-training-subsidy-100k-ai-courses-2027)
+- [98%的程式碼都交給AI，為何工作反而更累？27年資深工程師揭「深藍焦慮」](https://www.bnext.com.tw/article/93385/simon-willison-ai-agents-engineer-burnout)
 - [AI告訴我哪一步勝率最高，我反而更害怕犯錯！職業棋士黑嘉嘉如何走出「最佳解」陷阱？](https://www.bnext.com.tw/article/93247/hei-jiajia-ai-go-human-judgment)
 - [黃仁勳離開輝達後，晶片可以繼續賣，但誰能看見下一個AI浪潮？](https://www.bnext.com.tw/article/93044/nvidia-jensen-huang-step-down-successor-challenge)
 - [黃仁勳認婚外情後首度現身輝達總部！開會先向員工道歉，內部氣氛曝光](https://www.bnext.com.tw/article/93024/jensen-huang-nvidia-headquarters-apology-affair)
@@ -562,6 +586,11 @@
 - [無痛跳槽新AI工具!他教一招省力心法+提示詞,不必啃教學影片](https://www.bnext.com.tw/article/91043/how-to-adopt-ai-tools)
 
 ### 教學與工具應用
+- [Muse同名App不只一款！3個辨識技巧找對官方版本，邀請碼兌換再領10億Token](https://www.bnext.com.tw/article/93457/muse-download-official-app)
+- [Muse台灣版怎麼用？從momo、蝦皮比價到日本訂票，6組提示詞教你輕鬆上手](https://www.bnext.com.tw/article/93453/meta-muse-taiwan-prompt-guide)
+- [Muse新手必看！如何讓AI助理更好用？15個實用Skill推薦與安裝教學](https://www.bnext.com.tw/article/93450/meta-muse-taiwan-beginner-guide-15-skills)
+- [Gemini 4 Live Translate上線！Google翻譯搭配任何耳機，就能聽懂70多種語言：教學一次看](https://www.bnext.com.tw/article/93396/gemini-4-live-translate-google-translate-headphones)
+- [看到厲害的AI作品，卻不知道怎麼做？一組「逆向提示詞」拆解製作流程，讓你也能學會](https://www.bnext.com.tw/article/93358/ai-reverse-prompting-tutorial)
 - [Claude又解鎖新功能！AI工具秒變桌面App、免費版也能用，實作教學與提示詞一次看](https://www.bnext.com.tw/article/93214/claude-install-as-app-tutorial)
 - [Claude非營利優惠每人月付8美元起！台灣哪些組織能申請？資格、流程一次看](https://www.bnext.com.tw/article/93168/claude-nonprofit-discount-eligibility-application)
 - [Claude又跳「已達使用上限」？5招讓額度更耐用，工作別做到一半卡住](https://www.bnext.com.tw/article/93115/claude-usage-limit-saving-tips)
@@ -678,6 +707,7 @@
 - [無痛跳槽新AI工具!他教一招省力心法+提示詞,不必啃教學影片](https://www.bnext.com.tw/article/91043/how-to-adopt-ai-tools)
 
 ### 政策與法規
+- [想學AI別急著花錢！政府幫上班族出8成學費，近萬元課程自付不到2千元](https://www.bnext.com.tw/article/93404/ojt-training-subsidy-100k-ai-courses-2027)
 - [用AI幫市民找姻緣！東京都廳怎麼推AI？台北選戰可借鏡的首都經驗](https://www.bnext.com.tw/article/93050/tokyo-government-ai-matchmaking-taipei-election)
 - [「立即暫停全美資料中心建設！」民主黨議員擬推「超級AI禁令」草案，罪刑比照核武罪](https://www.bnext.com.tw/article/92963/democrats-asi-ban-data-center-moratorium)
 - [全美爆發「反資料中心」投票潮！38地區通過禁令、過半選民反對，AI擴張面臨政治逆風](https://www.bnext.com.tw/article/92933/us-midterms-data-center-ballot-backlash)
@@ -700,6 +730,7 @@
 - [Fable 5被下架，告密者是最大股東！Anthropic最強模型風波始末：為何管制？越獄風險多大?](https://www.bnext.com.tw/article/91244/anthropic-fable-5-us-export-control-jailbreak-and-china-ai-risk)
 
 ### 其他
+- [全員就業卻淪永久底層？DeepMind揭AI時代「管家經濟」陷阱，人類還剩什麼值錢？](https://www.bnext.com.tw/article/93406/deepmind-butler-economy-human-premium)
 - [每天滑Threads都在看？牛津2026年度字「Slopaganda」暴增1300%，AI劣質政宣為何更洗腦](https://www.bnext.com.tw/article/93315/oxford-word-of-the-year-2026-slopaganda)
 - [7大科技展會一次看！2026年12月到1月AWS、CES到達佛斯大會，時間、亮點總整理](https://www.bnext.com.tw/article/93283/2026-dec-2027-jan-tech-events-calendar-aws-ces-wef)
 - [AI告訴我哪一步勝率最高，我反而更害怕犯錯！職業棋士黑嘉嘉如何走出「最佳解」陷阱？](https://www.bnext.com.tw/article/93247/hei-jiajia-ai-go-human-judgment)
