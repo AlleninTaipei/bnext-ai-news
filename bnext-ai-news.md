@@ -1,8 +1,8 @@
 # bnext AI 新聞摘要總覽
 
 > 來源：[數位時代「AI 與大數據」分類頁](https://www.bnext.com.tw/categories/ai)  
-> 整理日期：2026-12-24  
-> 追蹤最新 20 頁、共計 561 篇文章，涵蓋 AI 產品發布、企業應用、產業動態、職場管理等主題。
+> 整理日期：2026-12-31  
+> 追蹤最新 20 頁、共計 568 篇文章，涵蓋 AI 產品發布、企業應用、產業動態、職場管理等主題。
 
 ---
 
@@ -10,10 +10,10 @@
 
 | 項目 | 數量 |
 |------|------|
-| 文章總數 | 561 篇 |
-| 本次新增 | 17 篇 |
+| 文章總數 | 568 篇 |
+| 本次新增 | 7 篇 |
 | 主題分類 | 8 大類 |
-| 更新日期 | 2026-12-24 |
+| 更新日期 | 2026-12-31 |
 
 ---
 
@@ -21,7 +21,19 @@
 
 保留最近 2 次更新新增的文章, 發布時間為抓取當下的相對時間.
 
-### 2026-12-24 本次新增 (17 篇)
+### 2026-12-31 本次新增 (7 篇)
+
+| 標題 | 發布時間 | 分類 | 連結 |
+|------|----------|------|------|
+| ChatGPT搜尋排名怎麼決定？OpenAI公開3大因素，你的聊天紀錄也可能影響搜尋結果 | 1小時前 | 技術與安全 / 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93713/chatgpt-search-ranking-factors-personalization) |
+| a16z揭2027年7大AI趨勢：AI走出螢幕、機器人走進職場！高中生也能打造獨角獸？ | 2小時前 | 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93715/a16z-big-ideas-2027-ai-trends) |
+| 微軟AI掌門人2027年15大預測：AI自己開公司、賺錢買算力，連人類都難以關掉它？ | 23小時前 | 產業動態與市場 / 技術與安全 | [閱讀](https://www.bnext.com.tw/article/93703/mustafa-suleyman-15-ai-predictions-2027) |
+| 蘋果AI Agent為何慢半拍？古爾曼揭內部「A至G」排期制：功能前一年就定案，難以靈活應變 | 2天前 | 產業動態與市場 / 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93676/apple-ai-agent-siri-late-2027) |
+| 學寫程式、數位行銷，政府最高補助10萬元！連8千元AI訂閱費都幫你繳，誰能申請？ | 3天前 | 政策與法規 | [閱讀](https://www.bnext.com.tw/article/93670/elite-youth-training-ai-tool-subsidy-2027) |
+| 企業人資用AI挑人、考核恐踩雷！勞動部：別把AI當裁員捷徑 | 6天前 | 政策與法規 / 職場與管理 | [閱讀](https://www.bnext.com.tw/article/93655/ai-hr-recruiting-layoff-labor-ministry-guidelines) |
+| AI天天更新，現在學會不會白學？我用Claude Code累積173篇文章後，發現4種能力不會過期 | 6天前 | 職場與管理 / 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93648/learn-ai-now-or-wait-for-next-model) |
+
+### 2026-12-24 前次新增 (17 篇)
 
 | 標題 | 發布時間 | 分類 | 連結 |
 |------|----------|------|------|
@@ -43,31 +55,12 @@
 | 對抗麵包「沒有明天」的宿命，多那之練出AI店長預知力 | 6天前 | 企業應用案例 | [閱讀](https://www.bnext.com.tw/article/93552/donutes-ai-bakery-demand-forecast) |
 | 讓ChatGPT、Claude變嚴格家教！Jane Street開源「蘇格拉底指令」，3步驟貼上就能用 | 6天前 | 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93554/jane-street-socratic-tutor-ai-learning-skill) |
 
-### 2026-12-17 前次新增 (15 篇)
-
-| 標題 | 發布時間 | 分類 | 連結 |
-|------|----------|------|------|
-| Anthropic內部報告：AI代理數量已是員工8倍，包辦逾90%程式碼，但人類「根本讀不完」 | 18小時前 | 產業動態與市場 / 職場與管理 | [閱讀](https://www.bnext.com.tw/article/93528/anthropic-scaling-agents-report-verification-bottleneck) |
-| AI做歌不用整首重來！Google發表Lyria 4，支援先排歌曲藍圖、單軌局部微調 | 21小時前 | 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93527/google-lyria-4-music-model-stem-editing) |
-| 從 IDE 到 AIDE， Mindify AI 以 Astra 布局人與 AI 共同研發的下一步 | 22小時前 | 企業應用案例 | [閱讀](https://www.bnext.com.tw/article/93517/MindifyAI-2026mtpe%20) |
-| ChatGPT Plus用戶也能用dotmail了！AI助理有自己的信箱，能幫你寄信詢價、追進度 | 1天前 | 產品發布與更新 / 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93521/chatgpt-plus-dotmail-email-setup) |
-| 不只是問答！Google發布全新Gemini Agent，自動幫你打電話、比價與整理行程 | 1天前 | 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93502/google-gemini-agent-proactive-assistant) |
-| 寫程式追近GPT！DeepSeek推V4.1-Flash更新版，可背景操作電腦、混用輝達與華為晶片訓練 | 1天前 | 產品發布與更新 / 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93504/deepseek-v4-1-flash-1214-nvidia-huawei-chips) |
-| Claude自訂手機小工具功能上線！一句話生成iOS、Android桌面Widget，串接行事曆與試算表 | 1天前 | 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93503/claude-custom-phone-widgets-ios-android) |
-| ChatGPT可以直接操作你的電腦了！Skydive新功能上線，動動嘴就能讓AI幫你做簡報、修圖 | 1天前 | 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93499/openai-chatgpt-skydive-computer-use) |
-| Anthropic執行長直言黃仁勳「不懂AI」！為何一邊警告AI失控、一邊繼續開發？ | 2天前 | 技術與安全 / 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93495/anthropic-dario-amodei-60-minutes-interview-ai-safety) |
-| 權重「指紋」露餡！最新報告揭：騰訊、阿里等六大中國AI實驗室，疑用受管制輝達Blackwell晶片 | 2天前 | 技術與安全 / 政策與法規 | [閱讀](https://www.bnext.com.tw/article/93487/china-ai-labs-nvidia-blackwell-fingerprint) |
-| Claude Duet正式開放！官方每周送500美元額度，資格、期限、注意事項一次看 | 2天前 | 產品發布與更新 / 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93486/claude-duet-december-credit) |
-| 程式測試贏Claude Fable、成本省9成！OpenAI新旗艦GPT-6.3 Astra亮相，首度原生看懂影片動作 | 2天前 | 產品發布與更新 | [閱讀](https://www.bnext.com.tw/article/93485/openai-gpt-6-3-astra-launch-audio-video) |
-| 新創才開拓市場，巨頭2周就跟進！從AI代理人到開放模型，創業者該上哪條賽道？ | 4天前 | 產業動態與市場 | [閱讀](https://www.bnext.com.tw/article/93454/ai-competition-agents-open-weight-startups) |
-| Muse、Claude Duet、Grok Bot⋯誰好用？5款AI代理優缺點比較，免費版不輸付費版！ | 5天前 | 教學與工具應用 | [閱讀](https://www.bnext.com.tw/article/93469/ai-agents-assistant-benchmark-comparison) |
-| AI沒有人的野心，就不危險了嗎？辛頓等22位學者警告研發加速，人類恐因過度授權而失控 | 5天前 | 技術與安全 | [閱讀](https://www.bnext.com.tw/article/93468/super-intelligence-ai-governance) |
-
 ---
 
 ## 主題分類
 
 ### 產品發布與更新
+- [蘋果AI Agent為何慢半拍？古爾曼揭內部「A至G」排期制：功能前一年就定案，難以靈活應變](https://www.bnext.com.tw/article/93676/apple-ai-agent-siri-late-2027)
 - [ChatGPT停用GPT-5.6 Sol！OpenAI為何淘汰舊模型？舊對話怎麼接續、備份？](https://www.bnext.com.tw/article/93636/chatgpt-gpt-5-6-sol-retirement-export-chat-history)
 - [你的AI可以跟別人的AI溝通了！Meta推出Muse Network，約聚餐、排工作行程都能代勞](https://www.bnext.com.tw/article/93609/meta-muse-network-agent-to-agent)
 - [OpenAI神秘新模型GPT-Ada亮相！暫不對外公開，卻幫物理學家解開數十年宇宙學與粒子難題](https://www.bnext.com.tw/article/93608/openai-gpt-ada-physics-voyager)
@@ -308,6 +301,9 @@
 - [幫富士康、永豐餘做虛擬分身!他導入AI把20人團隊精簡到4人、產能反拉5倍](https://www.bnext.com.tw/article/91049/ai-professionals-rubens)
 
 ### 產業動態與市場
+- [a16z揭2027年7大AI趨勢：AI走出螢幕、機器人走進職場！高中生也能打造獨角獸？](https://www.bnext.com.tw/article/93715/a16z-big-ideas-2027-ai-trends)
+- [微軟AI掌門人2027年15大預測：AI自己開公司、賺錢買算力，連人類都難以關掉它？](https://www.bnext.com.tw/article/93703/mustafa-suleyman-15-ai-predictions-2027)
+- [蘋果AI Agent為何慢半拍？古爾曼揭內部「A至G」排期制：功能前一年就定案，難以靈活應變](https://www.bnext.com.tw/article/93676/apple-ai-agent-siri-late-2027)
 - [機器人一年內可能會學會組裝IKEA家具，但為何還打掃不了Airbnb？大神學者稱「現場意外」才是大難關](https://www.bnext.com.tw/article/93640/sergey-levine-robots-ikea-airbnb)
 - [AI伺服器沒電就是昂貴廢鐵！台達如何從電網一路做到晶片，搶攻供電商機？](https://www.bnext.com.tw/article/93550/delta-ai-data-center-power-qa)
 - [比原訂早3個月！日本主權AI「Noetra」雙模型亮相，評測超車阿里Qwen3、攻製造業機器人](https://www.bnext.com.tw/article/93589/japan-noetra-sovereign-physical-ai-models-softbank-sony)
@@ -456,6 +452,8 @@
 - [行銷人AI實戰指南!「Gemini+NotebookLM」工作流,把10小時市場研究壓縮成20分鐘](https://www.bnext.com.tw/article/91075/gemini-notebooklm-8-step-market-research-workflow)
 
 ### 技術與安全
+- [ChatGPT搜尋排名怎麼決定？OpenAI公開3大因素，你的聊天紀錄也可能影響搜尋結果](https://www.bnext.com.tw/article/93713/chatgpt-search-ranking-factors-personalization)
+- [微軟AI掌門人2027年15大預測：AI自己開公司、賺錢買算力，連人類都難以關掉它？](https://www.bnext.com.tw/article/93703/mustafa-suleyman-15-ai-predictions-2027)
 - [機器人一年內可能會學會組裝IKEA家具，但為何還打掃不了Airbnb？大神學者稱「現場意外」才是大難關](https://www.bnext.com.tw/article/93640/sergey-levine-robots-ikea-airbnb)
 - [OpenAI神秘新模型GPT-Ada亮相！暫不對外公開，卻幫物理學家解開數十年宇宙學與粒子難題](https://www.bnext.com.tw/article/93608/openai-gpt-ada-physics-voyager)
 - [黃仁勳不忍了？Anthropic下一代Opus封鎖預訓練研究，輝達PO片反擊「開源從根本上必要」](https://www.bnext.com.tw/article/93583/anthropic-blocks-claude-llm-pretraining-research)
@@ -550,6 +548,8 @@
 - [從模型競爭走向算力經濟,INFINITIX 助客戶打造軟體定義 AI 基礎建設](https://www.bnext.com.tw/article/91042/infinitix_ai_2026_05)
 
 ### 職場與管理
+- [企業人資用AI挑人、考核恐踩雷！勞動部：別把AI當裁員捷徑](https://www.bnext.com.tw/article/93655/ai-hr-recruiting-layoff-labor-ministry-guidelines)
+- [AI天天更新，現在學會不會白學？我用Claude Code累積173篇文章後，發現4種能力不會過期](https://www.bnext.com.tw/article/93648/learn-ai-now-or-wait-for-next-model)
 - [勞動部AI指引懶人包｜公司導入AI就能裁員嗎？用AI排班、打考績前要先和誰談？](https://www.bnext.com.tw/article/93560/mol-workplace-ai-guidelines)
 - [Anthropic內部報告：AI代理數量已是員工8倍，包辦逾90%程式碼，但人類「根本讀不完」](https://www.bnext.com.tw/article/93528/anthropic-scaling-agents-report-verification-bottleneck)
 - [Muse、Claude Duet⋯AI助理愈來愈多，為何我反而更忙了？](https://www.bnext.com.tw/article/93461/personal-ai-assistants-span)
@@ -635,6 +635,8 @@
 - [無痛跳槽新AI工具!他教一招省力心法+提示詞,不必啃教學影片](https://www.bnext.com.tw/article/91043/how-to-adopt-ai-tools)
 
 ### 教學與工具應用
+- [ChatGPT搜尋排名怎麼決定？OpenAI公開3大因素，你的聊天紀錄也可能影響搜尋結果](https://www.bnext.com.tw/article/93713/chatgpt-search-ranking-factors-personalization)
+- [AI天天更新，現在學會不會白學？我用Claude Code累積173篇文章後，發現4種能力不會過期](https://www.bnext.com.tw/article/93648/learn-ai-now-or-wait-for-next-model)
 - [Claude Code最新12個技巧！Boris Cherny揭「放手工作流」：如何改用Projects、雲端自動跑？](https://www.bnext.com.tw/article/93641/claude-code-boris-cherny-12-tips-projects-verify)
 - [ChatGPT停用GPT-5.6 Sol！OpenAI為何淘汰舊模型？舊對話怎麼接續、備份？](https://www.bnext.com.tw/article/93636/chatgpt-gpt-5-6-sol-retirement-export-chat-history)
 - [Google公開年度AI技巧大全！找便宜機票、AI修圖、整理信件，70個實用功能一次看](https://www.bnext.com.tw/article/93635/google-ai-tips-2026)
@@ -765,6 +767,8 @@
 - [無痛跳槽新AI工具!他教一招省力心法+提示詞,不必啃教學影片](https://www.bnext.com.tw/article/91043/how-to-adopt-ai-tools)
 
 ### 政策與法規
+- [學寫程式、數位行銷，政府最高補助10萬元！連8千元AI訂閱費都幫你繳，誰能申請？](https://www.bnext.com.tw/article/93670/elite-youth-training-ai-tool-subsidy-2027)
+- [企業人資用AI挑人、考核恐踩雷！勞動部：別把AI當裁員捷徑](https://www.bnext.com.tw/article/93655/ai-hr-recruiting-layoff-labor-ministry-guidelines)
 - [勞動部AI指引懶人包｜公司導入AI就能裁員嗎？用AI排班、打考績前要先和誰談？](https://www.bnext.com.tw/article/93560/mol-workplace-ai-guidelines)
 - [權重「指紋」露餡！最新報告揭：騰訊、阿里等六大中國AI實驗室，疑用受管制輝達Blackwell晶片](https://www.bnext.com.tw/article/93487/china-ai-labs-nvidia-blackwell-fingerprint)
 - [想學AI別急著花錢！政府幫上班族出8成學費，近萬元課程自付不到2千元](https://www.bnext.com.tw/article/93404/ojt-training-subsidy-100k-ai-courses-2027)
